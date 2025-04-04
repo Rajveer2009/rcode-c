@@ -7,7 +7,7 @@ int decode(int argc, char *argv[]) {
 
   for (int i = 3; i < argc; i++) {
     int assciInt = atoi(argv[i]);
-    printf("%c", assciInt-code);
+    printf("%c", assciInt - code);
   }
   printf("\n");
 
@@ -21,10 +21,10 @@ int encode(int argc, char *argv[]) {
   int i;
   for (int i = 0; i < length; i++) {
     int assciInt = argv[3][i];
-    printf("%d ", assciInt+code);
+    printf("%d ", assciInt + code);
   }
   printf("\n");
-  
+
   return 0;
 }
 
